@@ -1,0 +1,155 @@
+*{
+    box-sizing: border-box;
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    color: #000;
+    background-color: transparent;
+}
+
+.box {
+    width: 340px;
+    height: 359px;
+    background-color: #D5E0F6;
+    margin: 46.5px 216px;
+    border-radius: 24px;
+}
+.header {
+    border-radius: 24px;
+    background-color: #1D1F26;
+    margin: 5.5px 7px ;
+    position: relative;
+
+}
+.header_title {
+    color: #E7E9FF;
+    font-size: 16px;
+    text-align: center;
+    padding: 43px 104px 44px;
+    font-family: "SemiBold", sans-serif;
+}
+.img {
+    position: absolute;
+    top: 64px;
+    right: 221px;
+    bottom: 43px;
+    left: 19px;
+}
+.flex {
+    display: flex;
+    justify-content: center;
+}
+.text {
+    margin: 50px 99px 4px 30px;
+    font-size: 16px;
+    width: 119px;
+    height: 20px;
+    line-height: 20px;
+    color: #1F242F;
+    white-space: nowrap;
+    font-family: "SemiBold" ,sans-serif;
+}
+.button {
+    background-color: #0571ED;
+    width: 62px;
+    height: 24px;
+    color: white;
+    border-radius: 12px;
+    margin-top: 50px;
+    margin-right: 23px;
+    border: none;
+    font-size: 12px;
+    line-height: 24px ;
+    font-family: 'Medium',sans-serif;
+}
+
+.box_2 {
+    width: 51px;
+    height: 20px;
+}
+.Text_1 {
+    color: #6B7387;
+    font-size: 12px;
+    font-family: "Medium" ,sans-serif;
+    margin: 0 259px 12px 30px;
+}
+.box_3 {
+    width: 350px;
+    height: 40px;
+}
+.Text_2 {
+    color: #6B7387;
+    font-size: 12px;
+    font-family: "Medium", sans-serif;
+    margin: 12px 30px;
+    line-height: 20px;
+}
+
+.box_4 {
+    width: 187px;
+    height: 20px;
+    margin-top: 12px;
+    margin-right: 123px;
+    margin-left: 30px;
+}
+
+.box_4 {
+    display: flex;
+    gap: 22px;
+    margin-right: 123px;
+    margin-bottom: 12px;
+
+}
+.stile {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+.number {
+    color: black;
+    font-size: 14px;
+    font-family: Bold,sans-serif;
+    font-weight: 600;
+
+}
+.Text_3 {
+    color: #6B7387;
+    font-size: 12px;
+    font-family: "medium", sans-serif;
+}
+.box_5 {
+    display: flex;
+    gap: 4px;
+    margin-left: 30px;
+    width: 107px;
+    
+}
+.Text_5 {
+    color: #0571ED;
+    font-size: 12px;
+    font-family: "Medium", sans-serif;
+    font-weight: 400;
+}
+
+.box_6 {
+    display: flex;
+    gap: 4px;
+    max-width: 46px;
+    margin-bottom: 20.5px;
+    margin-left: 30px;
+    width: 46px;
+}
+.India {
+    color: #AFB7CD;
+    font-size: 12px;
+    font-family: "Medium", sans-serif;
+}
+
+
+
+
+
+
+
